@@ -1,0 +1,10 @@
+{
+  "prawn": { "source": "https://commons.wikimedia.org/wiki/File:Shrimp.jpg" },
+  "bucket": { "source": "https://commons.wikimedia.org/wiki/File:Plastic_bucket.jpg" },
+  "slippers": { "source": "https://commons.wikimedia.org/wiki/File:Slippers.jpg" },
+  "cucumber": { "source": "https://commons.wikimedia.org/wiki/File:Cucumber.jpg" },
+  "baseball cap": { "source": "https://commons.wikimedia.org/wiki/File:Baseball_cap.jpg" },
+  "blueberries": { "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg" },
+  "garlic": { "source": "https://commons.wikimedia.org/wiki/File:Garlic.jpg" },
+  "laundry basket": { "source": "https://commons.wikimedia.org/wiki/File:Plastic_laundry_basket.jpg" }
+}
